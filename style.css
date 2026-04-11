@@ -1,5 +1,17 @@
 h1{
-    font-size:1.5 rem;
-    
+    font-size: 3 rem;
+    color: orange;
 }
 
+p{
+    font-size: 1.5 rem;
+    color: blue;
+}
+
+button{
+    color: white;
+    background-color: blue;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2 rem;
+}
